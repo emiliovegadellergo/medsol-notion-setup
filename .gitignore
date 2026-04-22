@@ -1,0 +1,43 @@
+# Variables de entorno (NUNCA commitear)
+.env
+.env.local
+.env.*.local
+
+# Entorno virtual
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Logs
+logs/*.log
+logs/*.txt
+logs/*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secretos y credenciales
+*.pem
+*.key
+credentials/
+
+# Outputs del script
+outputs/
+backups/
